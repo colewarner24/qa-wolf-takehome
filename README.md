@@ -6,10 +6,9 @@ Welcome to the QA Wolf take home assignment for our [QA Engineer](https://www.ta
 
 This assignment has two questions as outlined below. When you are done, upload your assignment to our [application page](https://www.task-wolf.com/apply-qae):
 
-
 ### Question 1
 
-In this assignment, you will create a script on [Hacker News](https://news.ycombinator.com/) using JavaScript and Microsoft's [Playwright](https://playwright.dev/) framework. 
+In this assignment, you will create a script on [Hacker News](https://news.ycombinator.com/) using JavaScript and Microsoft's [Playwright](https://playwright.dev/) framework.
 
 1. Install node modules by running `npm i`.
 
@@ -21,24 +20,25 @@ Note that you are welcome to update Playwright or install other packages as you 
 
 Why do you want to work at QA Wolf? Please record a short, ~2 min video using [Loom](https://www.loom.com/) that includes:
 
-1. Your answer 
+1. Your answer
 
 2. A walk-through demonstration of your code, showing a successful execution
 
-The answer and walkthrough should be combined into *one* video, and must be recorded using Loom as the submission page only accepts Loom links.
+The answer and walkthrough should be combined into _one_ video, and must be recorded using Loom as the submission page only accepts Loom links.
 
 ## Frequently Asked Questions
 
 ### What is your hiring process? When will I hear about next steps?
 
-This take home assignment is the first step in our hiring process, followed by a final round interview if it goes well. **We review every take home assignment submission and promise to get back to you either way within two weeks (usually sooner).** The only caveat is if we are out of the office, in which case we will get back to you when we return. If it has been more than two weeks and you have not heard from us, please do follow up.
+This take home assignment is the first step in our hiring process, followed by a final round interview if it goes well. **We review every take home assignment submission and will get back to you typically within a few weeks, though it can take longer.** Timing depends on where we are in the process and whether the team is out of the office. If some time has passed and you haven't heard from us, please feel free to reach out for a status update.
 
 The final round interview is a 2-hour technical work session that reflects what it is like to work here. We provide a $150 stipend for your time for the final round interview regardless of how it goes. After that, there may be a short chat with our director about your experience and the role.
 
 Our hiring process is rolling where we review candidates until we have filled our openings. If there are no openings left, we will keep your contact information on file and reach out when we are hiring again.
 
 ### Having trouble uploading your assignment?
-Be sure to delete your `node_modules` file, then zip your assignment folder prior to upload. 
+
+Be sure to delete your `node_modules` file, then zip your assignment folder prior to upload.
 
 ### How do you decide who to hire?
 
