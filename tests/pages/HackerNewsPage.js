@@ -32,6 +32,19 @@ class HackerNewsPage {
 
       if (timestamps.length < n) {
         // wait for the next page to load after clicking "More"
+
+        const moreLink = this.page.getByRole("link", {
+          name: "More",
+          exact: true,
+        });
+        const moreExists = await moreLink.isVisible();
+
+        if (!moreExists) {
+          throw new Error(
+            `Ran out of articles at ${timestamps.length} — expected ${n}`,
+          );
+        }
+
         await Promise.all([
           this.page.waitForNavigation(),
           this.page.getByRole("link", { name: "More", exact: true }).click(),
